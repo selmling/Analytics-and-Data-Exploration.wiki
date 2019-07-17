@@ -4,4 +4,4 @@ Below are the steps for running scripts to export data from ELAN:
 
 2. Drag the home folder where your data lives into the mac terminal
 
-3. Make the following changes to the eaf2csv.py file 
+3. Make the following changes to the [eaf2csv.py](https://github.com/selmling/Analytics-and-Data-Exploration/blob/master/eaf2csv.py) file 
