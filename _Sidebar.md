@@ -3,3 +3,5 @@
   - [Export Data from ELAN](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Export-Data-from-ELAN)
 
   - [Python Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Python-Resources)
+
+  - [R Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/R-Resources)
