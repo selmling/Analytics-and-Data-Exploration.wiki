@@ -4,4 +4,4 @@ The goal of this page is to guide data exportation from ELAN and support any fur
 
 1. See [this document](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Export-Data-from-ELAN) on exporting data from ELAN
 
-2. See this document for reliability analytics in R Studio
+2. See this document for analytics in R Studio
