@@ -8,7 +8,7 @@
 
 [Subset your Data in R (Studio)](https://www.youtube.com/watch?v=ahTLpzTIJNE)
 
-Get Reliability Metrics in R (Studio)
+Get Reliability Metrics in R (Studio):
 
   - [Intraclass Correlation](https://rdrr.io/cran/psy/man/icc.html)
 
