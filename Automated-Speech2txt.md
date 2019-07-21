@@ -2,7 +2,7 @@ This library of scripts will take a wav file and turn it into a raw speech trans
 
 [S2T Manual]()
 
-[S2T Instructions]()
+[S2T Instructions](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Speech2txt-Instructions)
 
 Interestingly, Google speech2txt was trained on adult-directed speech, thus it has trouble with infant-directed speech which organizes in quite distinct patterns. 
 
