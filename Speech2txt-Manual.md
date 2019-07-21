@@ -17,7 +17,7 @@ Before running the script, you need to make sure that you have the following req
 
 1. [pydub](https://pypi.org/project/pydub/)
 
-2. [SpeechRecognition(https://pypi.org/project/SpeechRecognition/)
+2. [SpeechRecognition](https://pypi.org/project/SpeechRecognition/)
 
 3. [pandas](https://pypi.org/project/pandas/)
 
