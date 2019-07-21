@@ -1,6 +1,6 @@
 This library of scripts will take a wav file and turn it into a raw speech transcript file. There will be manual cleaning of these .txt files after generation to clear out mistakes committed by the google speech to text API. 
 
-[S2T Manual]()
+[S2T Manual](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Speech2txt-Manual)
 
 [S2T Instructions](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Speech2txt-Instructions)
 
