@@ -5,3 +5,5 @@
   - [Python Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Python-Resources)
 
   - [R Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/R-Resources)
+
+  - [Automated Speech2txt](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Automated-Speech2txt)
