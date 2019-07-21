@@ -27,16 +27,15 @@
     - macOS: use the cd command for changing directories and dir command for viewing all the items in the current working directory. Here is a helpful reference of terminal commands for Windows.
 
     - Once you are in the correct working directory, run the following command:
-
-  ```
-  python3 <Main File Name>
-  ```
+    ```
+    python3 <Main File Name>
+    ```
 
     - In the demo the ﬁlename is wav2txt.py so we run the command as follows:
 
-  ```
-  python3 wav2txt.py
-  ```
+    ```
+    python3 wav2txt.py
+    ```
 
 5. After running the above command, the script might take some time to run depending on the size, quality, and contents of the audio ﬁle. Once the script has ﬁnished running, the folder should contain a ﬁle named processed_main.txt where ’main’ is the name of the audio ﬁle that was just processed.
 
