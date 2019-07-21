@@ -1,4 +1,5 @@
 #### Running the script 
+
 1. Create a new folder on your system (preferably on your Desktop). This is where you where you will run all the scripts from.
 
 2. Next, you have to add the following 4 things to the folder you just created:
@@ -21,9 +22,9 @@
   
 4.  You are now ﬁnally ready to run the script. Go ahead and open the command line application on your computer. The standard application is Terminal on macOS systems and Command Prompt on Windows. Once you have the terminal opened up, navigate your way to the folder that you created back in Step 1. Here are some helpful functions that will help you navigate your computer through the command line:
 
-  • macOS: use the cd command for changing directories and ls command for viewing all the items in the current working directory. Here is a helpful reference of terminal commands for macOS.
+  - macOS: use the cd command for changing directories and ls command for viewing all the items in the current working directory. Here is a helpful reference of terminal commands for macOS.
 
-  3 • macOS: use the cd command for changing directories and dir command for viewing all the items in the current working directory. Here is a helpful reference of terminal commands for Windows.
+  - macOS: use the cd command for changing directories and dir command for viewing all the items in the current working directory. Here is a helpful reference of terminal commands for Windows.
 
   Once you are in the correct working directory, run the following command:
 
