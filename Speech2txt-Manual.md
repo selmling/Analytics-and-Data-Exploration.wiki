@@ -15,14 +15,14 @@ Before running the script, you need to make sure that you have the following req
 
 - **Python Packages**: to run the script, you will need to install the following Python packages. You can install these using either the conda or pip package managers.
 
-1. [pydub](https://pypi.org/project/pydub/)
+  1. [pydub](https://pypi.org/project/pydub/)
 
-2. [SpeechRecognition](https://pypi.org/project/SpeechRecognition/)
+  2. [SpeechRecognition](https://pypi.org/project/SpeechRecognition/)
 
-3. [pandas](https://pypi.org/project/pandas/)
+  3. [pandas](https://pypi.org/project/pandas/)
 
-4. [os](https://pypi.org/project/os3/)
+  4. [os](https://pypi.org/project/os3/)
 
-5. [parselmouth](https://pypi.org/project/parselmouth/)
+  5. [parselmouth](https://pypi.org/project/parselmouth/)
 
-• Text Editor: While basic text editors such as TextEdit(macOS) and Notepad(Windows) would work perfectly ﬁne, I’d recommend installing a more visually advanced text editor to make running the script easier. [Atom](https://atom.io/) is recommended.
+**Text Editor**: While basic text editors such as TextEdit(macOS) and Notepad(Windows) would work perfectly ﬁne, installing a more visually advanced text editor to make running the script easier - [Atom](https://atom.io/) - is recommended.
