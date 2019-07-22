@@ -6,7 +6,7 @@ Parent modeling utterances will be placed in the third column. Parent modeling w
 
 - Note categorizations below -
 
-  - ![#ffa500](https://placehold.it/15/f03c15/000000?text=+) **Parent Modeling** (Drag item to 3rd column):
+  - ![#ffa500](https://placehold.it/15/ffa500/000000?text=+) **Parent Modeling** (Drag item to 3rd column):
 
     Babababababa, dadadada, doodoodoodo, nananana, lululululululu, dadadadadadada, rarararara, ada, aba, cacacacaca
 
@@ -14,7 +14,7 @@ Parent modeling utterances will be placed in the third column. Parent modeling w
 
     Moooo, ahhh, aaaaahhh, aaahh, wheee, k, oooooh, mmhmm, aaaahh, arf, oooo, oooh, ohhh, ah, peekaboo, mmmmommy, dada, yay, huh, boink, wow, woah, ew, uh ooh
 
-  - ![#330000](https://placehold.it/15/f03c15/000000?text=+) **Delete** :
+  - ![#330000](https://placehold.it/15/330000/000000?text=+) **Delete** :
 
     umm
 
