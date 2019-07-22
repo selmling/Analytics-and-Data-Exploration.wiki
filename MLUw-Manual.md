@@ -14,7 +14,7 @@ Parent modeling utterances will be placed in the third column. Parent modeling w
 
     Moooo, ahhh, aaaaahhh, aaahh, wheee, k, oooooh, mmhmm, aaaahh, arf, oooo, oooh, ohhh, ah, peekaboo, mmmmommy, dada, yay, huh, boink, wow, woah, ew, uh ooh
 
-  - ![#330000](https://placehold.it/15/330000/000000?text=+) **Delete** :
+  - ![#330000](https://placehold.it/15/8b0000/000000?text=+) **Delete** :
 
     umm
 
