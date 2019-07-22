@@ -8,4 +8,4 @@
 
   - [Automated Speech2txt](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Automated-Speech2txt)
 
-  - [Speech Transcription Analysis Workflow]()
+  - [Speech Transcription Analysis Workflow](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Speech-Transcription-Workflow)
