@@ -10,7 +10,7 @@ Parent modeling utterances will be placed in the third column. Parent modeling w
 
     Babababababa, dadadada, doodoodoodo, nananana, lululululululu, dadadadadadada, rarararara, ada, aba, cacacacaca
 
-  - ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)**Keep** :
+  - ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) **Keep** :
 
     Moooo, ahhh, aaaaahhh, aaahh, wheee, k, oooooh, mmhmm, aaaahh, arf, oooo, oooh, ohhh, ah, peekaboo, mmmmommy, dada, yay, huh, boink, wow, woah, ew, uh ooh
 
