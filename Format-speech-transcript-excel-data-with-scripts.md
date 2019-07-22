@@ -9,3 +9,5 @@
     - enter “nat_stat_dictionary.py” into the terminal
 
 Lab_Docs/BabyLab/Lab docs/Experiments-current/Colorado Corpus/Dictionaries
+
+
