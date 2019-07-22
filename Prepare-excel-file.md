@@ -8,7 +8,7 @@ Steps for getting speech transcriptions prepped for analysis:
 
 2. Set up your python environment
 
-  - anaconda is the best way to install python for Mac and pc (download and install it before moving on to step 2) https://www.anaconda.com/distribution/#download-section
+  - anaconda is the best way to install python for Mac and pc (download and install it before moving on to the next step ) https://www.anaconda.com/distribution/#download-section
 
   - Find your terminal app on your Mac and fire it up (lock it to the dock as well) type in `conda install pip` and press enter
 
