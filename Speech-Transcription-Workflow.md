@@ -4,4 +4,4 @@
 
 [2] [Prepare MLUw excel file](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Prepare-MLUw-excel-file)
 
-[3] Format your transcript data with scripts
+[3] [Format your transcript data with scripts](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Format-speech-transcript-excel-data-with-scripts)
