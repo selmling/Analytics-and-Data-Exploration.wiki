@@ -8,3 +8,7 @@
 ```bash
 grep -H "[A-Za-z0-9]" *.csv | cut -d, -f1-5 | sed "s|:|,|" > all.csv
 ```
+
+Road map:
+
+Figure out how to [skip headers](https://stackoverflow.com/questions/55780121/how-to-make-grep-ignore-first-line-and-process-other-line)...
