@@ -15,6 +15,12 @@ grep -H "[A-Za-z0-9]" *.csv | cut -d, -f1-5 | sed "s|:|,|" > all.csv
 find . -name '*\0*' | while read f; do mv "$f" "${f//\0/}"; done
 ```
 
+4. remove leading `0`'s from file names recursively:
+
+```bash
+for FILE in `ls`; do mv $FILE `echo $FILE | sed -e 's:^0*::'`; done
+```
+
 Road map:
 
 Figure out how to [skip headers](https://stackoverflow.com/questions/55780121/how-to-make-grep-ignore-first-line-and-process-other-line)...
