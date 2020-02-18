@@ -21,6 +21,12 @@ find . -name '*\0*' | while read f; do mv "$f" "${f//\0/}"; done
 for FILE in `ls`; do mv $FILE `echo $FILE | sed -e 's:^0*::'`; done
 ```
 
+5. Extract audio from video
+
+```bash
+ffmpeg -i input-video.avi -vn -acodec copy output-audio.aac
+```
+
 Road map:
 
 Figure out how to [skip headers](https://stackoverflow.com/questions/55780121/how-to-make-grep-ignore-first-line-and-process-other-line)...
