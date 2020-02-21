@@ -27,6 +27,12 @@ for FILE in `ls`; do mv $FILE `echo $FILE | sed -e 's:^0*::'`; done
 ffmpeg -i input-video.avi -vn -acodec copy output-audio.aac
 ```
 
+6. Move all files of a specified extension, within all subdirectories, to another directory
+
+```bash
+find test/ -name "*.csv" -exec mv {} test/ \;
+```
+
 Road map:
 
 Figure out how to [skip headers](https://stackoverflow.com/questions/55780121/how-to-make-grep-ignore-first-line-and-process-other-line)...
