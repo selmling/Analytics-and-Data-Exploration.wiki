@@ -27,7 +27,13 @@ for FILE in `ls`; do mv $FILE `echo $FILE | sed -e 's:^0*::'`; done
 ffmpeg -i input-video.avi -vn -acodec copy output-audio.aac
 ```
 
-6. Move all files of a specified extension, within all subdirectories, to another directory
+6. Extract audio from all videos in a directory
+
+```bash
+for f in *.mov; do ffmpeg -i "$f" -q:a 0 -map a "${f%.mov}.wav" ; done
+```
+
+7. Move all files of a specified extension, within all subdirectories, to another directory
 
 ```bash
 find test/ -name "*.csv" -exec mv {} test/ \;
