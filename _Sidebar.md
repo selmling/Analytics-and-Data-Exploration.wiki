@@ -11,3 +11,5 @@
   - [Speech Transcription Analysis Workflow](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Speech-Transcription-Workflow)
 
   - [Bash Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Bash-Resources)
+
+  - [Django Resources]
