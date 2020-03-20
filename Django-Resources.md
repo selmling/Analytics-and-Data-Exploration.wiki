@@ -1,18 +1,20 @@
 To run a django dev server and leave it running after you exit out of the terminal, follow these steps:
 
-- run 
+1. run 
 ```bash
 screen
 ```
-- run
+2. run
 ```bash
 python manage.py runserver "IP"
 ```
 
-- then press ctrl+a and press d to exit screen
+3. then press ctrl+a and press d to exit screen
 
-- when you log back in, simply go back in and type screen -r to take control again
+4. when you log back in, simply go back in and type screen -r to take control again
 
-Check out this link for instructions:  
+------------------------------
+
+This method was taken from the following:  
 
 https://stackoverflow.com/questions/1188542/django-runserver-permanent
