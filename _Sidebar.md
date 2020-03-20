@@ -12,4 +12,4 @@
 
   - [Bash Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Bash-Resources)
 
-  - [Django Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Django-Resource)
+  - [Django Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Django-Resources)
