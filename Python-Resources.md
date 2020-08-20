@@ -7,3 +7,5 @@ This page generally lists helpful python resources
 - [How to install python packages in the terminal](https://www.youtube.com/watch?v=jnpC_Ib_lbc) where the pip commands live: https://pypi.org/
 
 - [How to run a jupyter notebook on a remote computer](http://danielhnyk.cz/running-ipython-notebook-different-computer/)
+
+- [How to convert binary time series data stream to dataframe events](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Convert-binary-time-series-stream-to-event-dataframe)
