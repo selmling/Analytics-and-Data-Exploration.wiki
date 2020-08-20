@@ -1,8 +1,14 @@
+imports first
+
 ```python
 import pandas as pd
 import numpy as np
 import glob
+```
 
+define function
+
+```python
 def stream2event(sr,ss,path):
     nm_const = "final_sec.csv"
     for fname in glob.glob(path,recursive=True):
@@ -19,8 +25,16 @@ def stream2event(sr,ss,path):
         output.to_csv("{}{}".format(fname,nm_const), header = False, index=False, sep='\t')
 ```
 
+define function inputs
+
+```python
 sr = 48000
 ss = 40
 path = "../segment_csvs/**/*.csv"
+```
 
+call function to generate csv files
+
+```python
 stream2event(sr,ss,path)
+```
