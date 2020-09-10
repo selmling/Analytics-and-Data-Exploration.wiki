@@ -13,3 +13,5 @@ Get Reliability Metrics in R (Studio):
   - [Intraclass Correlation](https://rdrr.io/cran/psy/man/icc.html)
 
   - [Cohen's Kappa](https://rdrr.io/cran/psy/man/icc.html)
+
+Measure duration of every `.wav` file in a directory [here](https://marce10.github.io/warbleR/reference/wavdur.html)
