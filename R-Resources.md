@@ -15,3 +15,9 @@ Get Reliability Metrics in R (Studio):
   - [Cohen's Kappa](https://rdrr.io/cran/psy/man/icc.html)
 
 Measure duration of every `.wav` file in a directory [here](https://marce10.github.io/warbleR/reference/wavdur.html)
+
+Sanity check your R code results with Microsoft Excel:
+
+- [Excel formulas](https://www.youtube.com/watch?v=Jl0Qk63z2ZY&ab_channel=KevinStratvert)
+
+- [Conditional Excel formulas](https://www.excel-easy.com/examples/averageif.html)
