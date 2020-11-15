@@ -33,7 +33,13 @@ ffmpeg -i input-video.avi -vn -acodec copy output-audio.aac
 for f in *.mov; do ffmpeg -i "$f" -q:a 0 -map a "${f%.mov}.wav" ; done
 ```
 
-7. Move all files of a specified extension, within all subdirectories, to another directory
+7. Extract video clips from video
+
+```bash
+ffmpeg -ss 00:01:00 -i filename.mov -to 00:01:00 -c copy newname.mov
+```
+
+8. Move all files of a specified extension, within all subdirectories, to another directory
 
 ```bash
 find test/ -name "*.csv" -exec mv {} test/ \;
