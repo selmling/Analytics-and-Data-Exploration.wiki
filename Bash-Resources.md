@@ -15,31 +15,37 @@ grep -H "[A-Za-z0-9]" *.csv | cut -d, -f1-5 | sed "s|:|,|" > all.csv
 find . -name '*\0*' | while read f; do mv "$f" "${f//\0/}"; done
 ```
 
-4. remove leading `0`'s from file names recursively:
+4. remove last 3 characters from file names and retain the file extension
+
+```bash
+rename 's/(.*).{3}(\.md).*/$1$2/' *
+```
+
+5. remove leading `0`'s from file names recursively:
 
 ```bash
 for FILE in `ls`; do mv $FILE `echo $FILE | sed -e 's:^0*::'`; done
 ```
 
-5. Extract audio from video
+6. Extract audio from video
 
 ```bash
 ffmpeg -i input-video.avi -vn -acodec copy output-audio.aac
 ```
 
-6. Extract audio from all videos in a directory
+7. Extract audio from all videos in a directory
 
 ```bash
 for f in *.mov; do ffmpeg -i "$f" -q:a 0 -map a "${f%.mov}.wav" ; done
 ```
 
-7. Extract video clips from video
+8. Extract video clips from video
 
 ```bash
 ffmpeg -ss 00:01:00 -i filename.mov -to 00:01:00 -c copy newname.mov
 ```
 
-8. Move all files of a specified extension, within all subdirectories, to another directory
+9. Move all files of a specified extension, within all subdirectories, to another directory
 
 ```bash
 find test/ -name "*.csv" -exec mv {} test/ \;
