@@ -51,6 +51,16 @@ ffmpeg -ss 00:01:00 -i filename.mov -to 00:01:00 -c copy newname.mov
 find test/ -name "*.csv" -exec mv {} test/ \;
 ```
 
+10. Return the duration of all `.mov` files in a directory
+
+```bash
+for f in *.mov
+do
+  echo -n "$f "
+  ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$f"
+done
+```
+
 Road map:
 
 Figure out how to [skip headers](https://stackoverflow.com/questions/55780121/how-to-make-grep-ignore-first-line-and-process-other-line)...
