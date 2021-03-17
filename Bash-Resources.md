@@ -66,6 +66,8 @@ done
 - [parselmouth](https://stackoverflow.com/questions/57216060/how-to-calculate-audio-metrics-through-parselmouth-on-a-subsequence-of-audio/57222209#57222209)
 - [pydub](https://stackoverflow.com/questions/37999150/how-to-split-a-wav-file-into-multiple-wav-files)
 
-Road map:
+11. Write all the file names in a directory to a `.txt` file
 
-Figure out how to [skip headers](https://stackoverflow.com/questions/55780121/how-to-make-grep-ignore-first-line-and-process-other-line)...
+```bash
+ls > contents.txt
+```
