@@ -15,3 +15,5 @@
   - [Django Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Django-Resources)
 
   - [Praat Parselmouth Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Praat-Parselmouth-Resources)
+
+  - [MTurk Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/MTurk-Resources)
