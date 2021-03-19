@@ -71,3 +71,11 @@ done
 ```bash
 ls > contents.txt
 ```
+
+12. Crop out black bars on the side of a video (batch)
+
+```bash
+for f in *.mp4; do
+  ffmpeg -i "$f" -vf crop=1280:1024:380:38 "converted/$f"
+done;
+```
