@@ -9,3 +9,13 @@ This page generally lists helpful python resources
 - [How to run a jupyter notebook on a remote computer](http://danielhnyk.cz/running-ipython-notebook-different-computer/)
 
 - [How to convert binary time series data stream to dataframe events](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Convert-binary-time-series-stream-to-event-dataframe)
+
+- `mm:ss.ms` to seconds function:
+
+  ```python
+  def get_seconds(time_str):
+    """Get Seconds from mm:ss.ms"""
+    
+    m, s, ms = time_str.replace('.', ':').split(':')
+    return int(m) * 60 + int(s) + int(ms) / 100
+   ```
