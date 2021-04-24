@@ -79,3 +79,9 @@ for f in *.mp4; do
   ffmpeg -i "$f" -vf crop=1280:1024:380:38 "converted/$f"
 done;
 ```
+
+13. All Markdown in directory to HTML 
+
+```bash
+for i in /some/directory/*.md; do pandoc -f markdown -t html -s "$i" > "$i".html; done;
+```
