@@ -16,4 +16,6 @@
 
   - [Praat Parselmouth Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Praat-Parselmouth-Resources)
 
+  - [Github Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Github-resources)
+
   - [MTurk Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/MTurk-Resources)
