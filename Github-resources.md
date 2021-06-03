@@ -7,12 +7,12 @@ git init
 #### Pull repo
 
 first time:
-- ```bash
+```bash
 git clone /path/to/repository
 ```
 
 thereafter:
-- ```bash
+```bash
 git pull
 ```
 
