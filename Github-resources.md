@@ -1,6 +1,6 @@
 #### Initialize repo
 
-- ```bash
+```bash
 git init
 ```
 
@@ -18,24 +18,21 @@ git pull
 
 #### Push repo
 
--```bash
+```bash
 git add .
 ```
 
--```bash
+```bash
 git commit -m "Commit message"
 ```
 
--```bash
+```bash
 git remote add origin <server url>
 ```
 
--```bash
+```bash
 git push origin master
 ```
-
-- 
-
 
 ----
 
