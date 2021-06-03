@@ -4,6 +4,8 @@
 git init
 ```
 
+----
+
 #### Pull repo
 
 first time:
@@ -15,6 +17,8 @@ thereafter:
 ```bash
 git pull
 ```
+
+----
 
 #### Push repo
 
