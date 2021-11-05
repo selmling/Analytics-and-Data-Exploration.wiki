@@ -85,3 +85,23 @@ done;
 ```bash
 for i in /some/directory/*.md; do pandoc -f markdown -t html -s "$i" > "$i".html; done;
 ```
+
+14. Unzip all `.gz` files in directory:
+
+```bash
+gunzip -dk *.gz
+```
+
+15. Convert extensionless files into `.txt` files:
+
+```bash
+for f in * ; do
+    mv "$f" "$f.txt"
+done
+```
+
+16.  Concatenante multiple `.txt` files to single `.txt` file:
+
+```bash
+cat * > 5gms_final.txt
+```
