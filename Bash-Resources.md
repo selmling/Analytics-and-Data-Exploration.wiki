@@ -105,3 +105,9 @@ done
 ```bash
 cat * > 5gms_final.txt
 ```
+
+17. Sum the second column of a grep return:
+
+```bash
+grep "individuals" all.txt | awk '{ SUM += $3} END { print SUM }'
+```
