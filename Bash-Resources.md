@@ -111,3 +111,9 @@ cat * > 5gms_final.txt
 ```bash
 grep "individuals" all.txt | awk '{ SUM += $3} END { print SUM }'
 ```
+
+18. Remove character from files in directory and save in place:
+
+```bash
+sed -e s/,//g -i *
+```
