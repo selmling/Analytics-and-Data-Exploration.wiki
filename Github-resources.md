@@ -38,7 +38,7 @@ The repo in this case is local and already exists, and you just want to put it o
     git push -u origin master
     ```
 
-* Note that github will need an personal access token instead of a password -- see [github docs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) on the matter to resolve.
+    \* Note that github will need an personal access token instead of a password -- see [github docs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) on the matter to resolve.
 ----
 
 #### Pull repo
