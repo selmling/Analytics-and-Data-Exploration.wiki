@@ -6,7 +6,7 @@ The repo in this case is local and already exists, and you just want to put it o
 
 2. Within the local project folder, remove git:
 
-```bash
+- ```bash
 rm .git /S/Q
 ```
 
