@@ -12,31 +12,31 @@ The repo in this case is local and already exists, and you just want to put it o
 
 3. Initialize a new git repo:
 
-```bash
-git init
-```
+    ```bash
+    git init
+    ```
 
 4. Add all the files in your project to the repo:
 
-```bash
-git add .
-```
+    ```bash
+    git add .
+    ```
 
 5. Add a commit with comment:
 
-```bash
-git commit -m "initial commit"
-```
+    ```bash
+    git commit -m "initial commit"
+    ```
 
 6. Upload to repo:
 
-```bash
-git remote add origin URL
-```
+    ```bash
+    git remote add origin URL
+    ```
 
-```bash
-git push -u origin master
-```
+    ```bash
+    git push -u origin master
+    ```
 ----
 
 #### Pull repo
@@ -44,14 +44,14 @@ git push -u origin master
 This is where a repo already exists on github.com but you want it on your local machine
 
 First time:
-```bash
-git clone /path/to/repository
-```
+    ```bash
+    git clone /path/to/repository
+    ```
 
 Thereafter:
-```bash
-git pull
-```
+    ```bash
+    git pull
+    ```
 
 ----
 
@@ -60,24 +60,24 @@ git pull
 This is where you have a version of the repo locally, but need to push the updated files to github.com
 
 1. Add the new files:
-```bash
-git add .
-```
+    ```bash
+    git add .
+    ```
 
 2. Commit new files with a message:
-```bash
-git commit -m "Commit message"
-```
+    ```bash
+    git commit -m "Commit message"
+    ```
 
 3. Point to target github repo:
-```bash
-git remote add origin <server url>
-```
+    ```bash
+    git remote add origin <server url>
+    ```
 
 4. Push your commit to the repo:
-```bash
-git push origin master
-```
+    ```bash
+    git push origin master
+    ```
 
 ----
 #### Resources:
