@@ -43,13 +43,13 @@ The repo in this case is local and already exists, and you just want to put it o
 
 This is where a repo already exists on github.com but you want it on your local machine
 
-First time:
+- First time:
 
     ```bash
     git clone /path/to/repository
     ```
 
-Thereafter:
+- Thereafter:
 
     ```bash
     git pull
