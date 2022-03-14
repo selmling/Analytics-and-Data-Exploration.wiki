@@ -19,3 +19,5 @@
   - [Github Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Github-resources)
 
   - [MTurk Resources](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/MTurk-Resources)
+
+  - [Regex Resource](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Regex-Resource)
