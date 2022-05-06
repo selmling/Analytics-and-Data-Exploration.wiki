@@ -73,7 +73,7 @@ This is where you have a version of the repo locally, but need to push the updat
     git commit -m "Commit message"
     ```
 
-3. Point to target github repo:
+3. Point to target github repo (only run this on first push):
     ```bash
     git remote add origin <server url>
     ```
