@@ -82,7 +82,7 @@ This is where you have a version of the repo locally, but need to push the updat
     ```bash
     git push origin master
     ```
-If this command hangs after the `Total` line, see [this](https://stackoverflow.com/a/68711337) SO post. 
+    \* Note that if this command hangs after the `Total` line, see [this](https://stackoverflow.com/a/68711337) SO post. 
 ----
 #### Resources:
 
