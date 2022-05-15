@@ -117,3 +117,9 @@ grep "individuals" all.txt | awk '{ SUM += $3} END { print SUM }'
 ```bash
 sed -e s/,//g -i *
 ```
+
+19. File name uppercase letters to lower case:
+
+```bash
+for i in $( ls | grep [A-Z] ); do mv -i $i `echo $i | tr 'A-Z' 'a-z'`; done
+```
