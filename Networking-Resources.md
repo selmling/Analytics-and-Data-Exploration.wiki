@@ -21,15 +21,13 @@ sudo chmod -R 777 /srv/dev-disk-by-uuid-40fcf7a3-a413-452d-8751-318146c099ce/Vid
 5. create a bash script:
 
 ```bash
-sudo nano /usr/bin/script.sh
+sudo nano /usr/bin/maintenance.sh
 ```
 
 ```bash
 #!/bin/bash
-
-while true
-do
- // Your statements goes here
- sleep 10
-done
+sudo apt update
+sudo apt upgrade -y
+sudo apt autoremove -y
+sudo apt autoclean
 ```
