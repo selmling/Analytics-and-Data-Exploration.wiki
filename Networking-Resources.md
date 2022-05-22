@@ -24,8 +24,7 @@ sudo chmod -R 777 /srv/dev-disk-by-uuid-40fcf7a3-a413-452d-8751-318146c099ce/Vid
 sudo nano /usr/bin/script.sh
 ```
 
-```
-bash
+```bash
 #!/bin/bash
 
 while true
