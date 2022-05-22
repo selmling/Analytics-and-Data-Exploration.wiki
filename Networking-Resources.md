@@ -46,7 +46,7 @@ sudo chmod +x /usr/bin/maintenance.sh
 sudo nano /lib/systemd/system/shellscript.service 
 ```
 
-Add these lines in the script, changing the name and directory to reflect your target `.sh` script:
+   Add these lines in the script, changing the name and directory to reflect your target `.sh` script:
 
 ```service
 [Unit]
