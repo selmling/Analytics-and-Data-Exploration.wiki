@@ -58,3 +58,12 @@ ExecStart=/usr/bin/script.sh
 [Install]
 WantedBy=multi-user.target
 ```
+
+Enable the new service you just created:
+
+```bash
+sudo systemctl daemon-reload 
+sudo systemctl enable shellscript.service 
+sudo systemctl start shellscript.service
+sudo systemctl status shellscript.service 
+```
