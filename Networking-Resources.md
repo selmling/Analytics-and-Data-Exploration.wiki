@@ -31,3 +31,30 @@ sudo apt upgrade -y
 sudo apt autoremove -y
 sudo apt autoclean
 ```
+
+6. Set execute permission to script:
+
+```bash
+sudo chmod +x /usr/bin/maintenance.sh
+```
+
+7. Add script execution to crontab
+
+8. Create a system service to run the script at reboot (change `shellscript` to a more appropriate name):
+
+```bash
+sudo nano /lib/systemd/system/shellscript.service 
+```
+
+Add these lines in the script, changing the name and directory to reflect your target `.sh` script:
+
+```service
+[Unit]
+Description=My Shell Script
+
+[Service]
+ExecStart=/usr/bin/script.sh
+
+[Install]
+WantedBy=multi-user.target
+```
