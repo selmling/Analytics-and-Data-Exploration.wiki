@@ -1,4 +1,4 @@
-1. measure a raspberry pi’s temp with [`measure_temp.py`](https://github.com/selmling/Analytics-and-Data-Exploration/blob/master/python_scripts/measure_temps.py)
+1. measure a raspberry pi’s temp with [`measure_temps.py`](https://github.com/selmling/Analytics-and-Data-Exploration/blob/master/python_scripts/measure_temps.py)
 
 2. Mount an smb share within terminal:
 
