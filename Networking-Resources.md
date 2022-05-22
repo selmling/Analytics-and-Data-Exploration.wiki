@@ -25,6 +25,7 @@ sudo nano /usr/bin/script.sh
 ```
 
 ```
+bash
 #!/bin/bash
 
 while true
