@@ -1,29 +1,31 @@
-### `dplyr`:
+`dplyr`:
 
-### R techniques:
+R techniques:
 
-Get Reliability Metrics in R (Studio):
+- Get Reliability Metrics in R (Studio):
 
   - [Intraclass Correlation](https://rdrr.io/cran/psy/man/icc.html)
 
   - [Cohen's Kappa](https://rdrr.io/cran/psy/man/icc.html)
 
-Measure duration of every `.wav` file in a directory [here](https://marce10.github.io/warbleR/reference/wavdur.html)
+- Measure duration of every `.wav` file in a directory 
 
-### Links for learning R:
+  - [here](https://marce10.github.io/warbleR/reference/wavdur.html)
 
-[What is R Studio?](https://www.youtube.com/watch?v=riONFzJdXcs)
+Links for learning R:
 
-[Import Data in R (Studio)](https://www.datacamp.com/community/tutorials/r-data-import-tutorial#txt)
+- [What is R Studio?](https://www.youtube.com/watch?v=riONFzJdXcs)
 
-[Install Packages in R (Studio)](https://www.r-bloggers.com/installing-r-packages/)
+- [Import Data in R (Studio)](https://www.datacamp.com/community/tutorials/r-data-import-tutorial#txt)
 
-[Get Basic Descriptives in R (Studio)](https://www.youtube.com/watch?v=_V8eKsto3Ug&t=3349s)
+- [Install Packages in R (Studio)](https://www.r-bloggers.com/installing-r-packages/)
 
-[Subset your Data in R (Studio)](https://www.youtube.com/watch?v=ahTLpzTIJNE)
+- [Get Basic Descriptives in R (Studio)](https://www.youtube.com/watch?v=_V8eKsto3Ug&t=3349s)
 
-Sanity check your R code results with Microsoft Excel:
+- [Subset your Data in R (Studio)](https://www.youtube.com/watch?v=ahTLpzTIJNE)
 
-- [Excel formulas](https://www.youtube.com/watch?v=Jl0Qk63z2ZY&ab_channel=KevinStratvert)
+- Sanity check your R code results with Microsoft Excel:
 
-- [Conditional Excel formulas](https://www.excel-easy.com/examples/averageif.html)
+  - [Excel formulas](https://www.youtube.com/watch?v=Jl0Qk63z2ZY&ab_channel=KevinStratvert)
+
+  - [Conditional Excel formulas](https://www.excel-easy.com/examples/averageif.html)
