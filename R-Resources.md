@@ -1,8 +1,6 @@
-#### dplyr:
+### `dplyr`:
 
-
-
-#### R techniques:
+### R techniques:
 
 Get Reliability Metrics in R (Studio):
 
@@ -12,7 +10,7 @@ Get Reliability Metrics in R (Studio):
 
 Measure duration of every `.wav` file in a directory [here](https://marce10.github.io/warbleR/reference/wavdur.html)
 
-#### Links for learning R:
+### Links for learning R:
 
 [What is R Studio?](https://www.youtube.com/watch?v=riONFzJdXcs)
 
