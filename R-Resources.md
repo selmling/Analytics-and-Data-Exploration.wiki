@@ -1,5 +1,27 @@
 `dplyr`:
 
+- Five main verbs for data manipulation:
+
+  - `filter()`: pick observation based on their values 
+
+  - `arrange()`: reorder rows
+
+  - `mutate()`: create new variables as a function of existing variables
+
+  - `summarize()`: collapse many values down to a single summary
+
+- These can all be used as a function of the entire dataframe / tibble OR group-wise:
+
+  - `group_by()`: changes the scope of following function from operating on the entire dataset to operating on it group-by-group. 
+
+- Each of these functions work similarly:
+
+  - First argument of the function is always the data frame.
+
+  - Subsequent arguments describe what to do with the data frame, using the variable names without quotes
+
+  - Result in a new data frame
+
 R techniques:
 
 - Get Reliability Metrics in R (Studio):
