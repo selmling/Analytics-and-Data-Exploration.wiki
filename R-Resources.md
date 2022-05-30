@@ -22,6 +22,10 @@
 
   - Result in a new data frame
 
+- Useful creation functions
+
+  - `x / sum(x)`: proportion of the total. 
+
 R techniques:
 
 - Get Reliability Metrics in R (Studio):
