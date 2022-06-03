@@ -36,6 +36,10 @@
 
   - `na.rm = TRUE`: drop NA rows
 
+- Useful operators:
+
+  - `%>%` pipe operator, hotkey: `command+shift+M`
+
 #### R techniques:
 
 - Get Reliability Metrics in R (Studio):
