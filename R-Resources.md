@@ -1,8 +1,3 @@
-# Table of Contents
-1. [`dplyr`](#`dplyr`:)
-2. [R techniques](#R techniques:)
-3. [Links for learning R](#Links for learning R)
-
 #### `dplyr`:
 
 - Five main verbs for data manipulation:
