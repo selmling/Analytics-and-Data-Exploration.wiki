@@ -26,9 +26,13 @@
 
   - Result in a new data frame
 
-- Useful creation functions
+- Useful creation functions:
 
-  - `x / sum(x)`: proportion of the total. 
+  - `x / sum(x)`: proportion of the total
+
+  - `y - mean(y)`: difference from the mean
+
+ 
 
 #### R techniques:
 
