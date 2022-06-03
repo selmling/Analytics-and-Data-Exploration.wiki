@@ -1,4 +1,4 @@
-`dplyr`:
+#### `dplyr`:
 
 - Five main verbs for data manipulation:
 
@@ -26,7 +26,7 @@
 
   - `x / sum(x)`: proportion of the total. 
 
-R techniques:
+#### R techniques:
 
 - Get Reliability Metrics in R (Studio):
 
@@ -38,7 +38,7 @@ R techniques:
 
   - [here](https://marce10.github.io/warbleR/reference/wavdur.html)
 
-Links for learning R:
+### Links for learning R:
 
 - [What is R Studio?](https://www.youtube.com/watch?v=riONFzJdXcs)
 
