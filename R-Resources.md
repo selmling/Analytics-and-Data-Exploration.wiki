@@ -32,7 +32,9 @@
 
   - `y - mean(y)`: difference from the mean
 
- 
+- Useful wrangling functions:
+
+  - `na.rm = TRUE`: drop NA rows
 
 #### R techniques:
 
