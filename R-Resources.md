@@ -38,7 +38,7 @@
 
 - Useful operators:
 
-  - `%>%` pipe operator, hotkey: `command+shift+M`: use this instead of creating intermediate-step variables
+  - `%>%` pipe operator, hotkey: `command+shift+M`: use this instead of creating intermediate-step variables, useful to read this symbol as “then”
 
 #### R techniques:
 
