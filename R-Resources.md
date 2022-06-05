@@ -32,7 +32,9 @@
 
   - `y - mean(y)`: difference from the mean
 
-  - `(n())` to count, or `(sum(!is.na(x)))` to count nonmissing values
+  - `(n())`: to count, or `(sum(!is.na(x)))`: to count nonmissing values
+
+  - `quantile(x, 0.25)`: find value of x that is greater than 25% of the values (and less than 75%)
 
 - Useful wrangling functions:
 
