@@ -32,6 +32,8 @@
 
   - `y - mean(y)`: difference from the mean
 
+  - `(n())` to count, or `(sum(!is.na(x)))` to count nonmissing values
+
 - Useful wrangling functions:
 
   - `na.rm = TRUE`: drop NA rows
