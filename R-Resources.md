@@ -56,7 +56,13 @@
 
   - [here](https://marce10.github.io/warbleR/reference/wavdur.html)
 
-### Links for learning R:
+#### RStudio themes and fonts:
+
+- [ththeme-editor](https://tmtheme-editor.herokuapp.com/#!/editor/theme/Wildlife%20-%20Day)
+
+- [Fira Code iScript](https://github.com/kencrocken/FiraCodeiScript)
+
+#### Links for learning R:
 
 - [What is R Studio?](https://www.youtube.com/watch?v=riONFzJdXcs)
 
