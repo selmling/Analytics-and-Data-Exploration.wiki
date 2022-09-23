@@ -1,0 +1,1 @@
+- [text 2 speech audio file](https://www.annenbergdl.org/tutorials/convert-text-to-an-audio-file-with-macs-automator/)
