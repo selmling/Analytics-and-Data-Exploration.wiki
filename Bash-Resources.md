@@ -123,3 +123,17 @@ sed -e s/,//g -i *
 ```bash
 for i in $( ls | grep [A-Z] ); do mv -i $i `echo $i | tr 'A-Z' 'a-z'`; done
 ```
+
+20. Shell script (`data_server.sh`) for sshing into a server and starting a service
+
+```bash
+#!/usr/bin/expect -f
+spawn ssh ubuntu@192.168.0.155
+expect "password"
+send "Shure*m78\r"
+expect "$ "
+send "screen -S tweet -d -m code-server —host 0.0.0.0\r"
+expect "$ "
+send "exit\r"
+interact
+```
