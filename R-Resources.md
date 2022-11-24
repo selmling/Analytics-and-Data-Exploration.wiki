@@ -56,6 +56,8 @@
 
   - [here](https://marce10.github.io/warbleR/reference/wavdur.html)
 
+- [Power analysis in R](https://github.com/selmling/Analytics-and-Data-Exploration/wiki/Power-Analysis-in-R)
+
 #### RStudio themes and fonts:
 
 - [ththeme-editor](https://tmtheme-editor.herokuapp.com/#!/editor/theme/Wildlife%20-%20Day)
