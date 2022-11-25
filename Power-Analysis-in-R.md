@@ -18,4 +18,4 @@ Typically using the `pwr.t.test` function from this package which requires the p
 
 - `type`
 
-  This 
+  "two.sample", "one.sample", or "paired". For contingent vs yoked, it would be paired.
