@@ -19,3 +19,18 @@ Typically using the `pwr.t.test` function from this package which requires the p
 - `type`
 
   "two.sample", "one.sample", or "paired". For contingent vs yoked, it would be paired. For together vs apart, it would be paired.
+
+Here is some example code for using `pwr` to generate a desired sample size using power analysis:
+
+```r
+library("pwr")
+
+# ---- Piazza et al., 2020
+
+t_power <- pwr.t.test(d = .37,
+                     sig.level = .05,
+                     power = .8,
+                     type = "paired")
+
+t_power
+```
