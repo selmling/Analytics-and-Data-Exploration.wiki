@@ -91,5 +91,3 @@ ssh-keygen -t rsa -b 2048
     - under the remote's entry in this file, add a `IdentityFile` field and paste the directory of your private key file after it (e.g., the file with no `.pub` extension)
 
 ----
-
-117's mullvad key: fvmDjbaS42RhK4N+lOxZusFdwMtwTyLybRz2beIKBxU=
