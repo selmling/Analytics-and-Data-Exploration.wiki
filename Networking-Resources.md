@@ -90,4 +90,10 @@ ssh-keygen -t rsa -b 2048
 
     - under the remote's entry in this file, add a `IdentityFile` field and paste the directory of your private key file after it (e.g., the file with no `.pub` extension)
 
+10. Save a server password to disk
+
+```zsh
+security add-generic-password -a user123 -s MyServer -w mySecretPassword
+```
+
 ----
