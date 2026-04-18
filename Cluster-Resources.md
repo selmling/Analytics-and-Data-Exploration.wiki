@@ -22,29 +22,6 @@ cd ~
 git clone git@github.com:USERNAME/REPO.git
 ```
 
-Update an existing repo and switch branches:
-
-```bash
-cd ~/REPO
-git fetch origin
-git checkout branch-name
-git pull origin branch-name
-```
-
-Check recent git history:
-
-```bash
-cd ~/REPO
-git log --oneline -5
-```
-
-Check whether your working tree is clean:
-
-```bash
-cd ~/REPO
-git status
-```
-
 ## Copy files between your laptop and the cluster
 
 Copy one file from your local machine to the cluster:
@@ -146,7 +123,7 @@ REPO_DIR="$HOME/REPO"
 cd "${REPO_DIR}"
 
 R_LIBS_USER=~/R/x86_64-redhat-linux-gnu-library/4.5 \
-Rscript analyses/analysis_2/turn_taking_extension.R
+Rscript analyses/analysis_2/your_r_script.R
 ```
 
 ## Submit and monitor Slurm jobs
@@ -213,25 +190,7 @@ If R says a package is missing, install it into your user library:
 R_LIBS_USER=~/R/x86_64-redhat-linux-gnu-library/4.5 Rscript -e 'install.packages("broom.mixed", repos="https://cloud.r-project.org")'
 ```
 
-If your script says a data file does not exist, verify the path:
-
-```bash
-ls /home/NETID/REPO/data/laugh_turn_dat.csv
-```
-
-## Useful repo and file checks
-
-Check that a target script exists:
-
-```bash
-ls ~/REPO/analyses/analysis_2/turn_taking_extension.R
-```
-
-Find large files in a repo:
-
-```bash
-find ~/REPO -type f -size +100M
-```
+## Useful repo and file commands
 
 Bundle outputs for download:
 
@@ -293,12 +252,3 @@ Check that required input files exist:
 ```bash
 ls ~/REPO/data
 ```
-
-## Common questions to ask when a job fails
-
-- Does the input file actually exist where the script expects it?
-- Did I load the same R module interactively and in the Slurm script?
-- Are my R packages installed in my user library?
-- Am I on the branch or commit I think I am?
-- Did the Slurm script `cd` into the correct repo?
-- Is the error coming from Slurm, module loading, or R itself?
